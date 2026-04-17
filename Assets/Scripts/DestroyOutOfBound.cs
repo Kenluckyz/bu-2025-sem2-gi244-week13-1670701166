@@ -12,11 +12,13 @@ public class DestroyOutOfBound : MonoBehaviour
         // [2] if the object goes out of the top bound
         if (transform.position.z > topBound)
         {
-            Destroy(gameObject);
+            //Destroy(gameObject);
+            ProjectileObjectPool.staticInstance.Return(this.gameObject);
         }
         else if (transform.position.z < lowerBound)
         {
-            Destroy(gameObject);
+            //Destroy(gameObject);
+            ProjectileObjectPool.staticInstance.Return(this.gameObject);
         }
     }
 }

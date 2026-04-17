@@ -3,12 +3,24 @@
   "WorkspaceRootPath": "C:\\Unity(program)\\Lab13(Programming)\\bu-2025-sem2-gi244-week13-1670701166\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{C314B753-291F-D8C0-3568-4A2BFD85049E}|Assembly-CSharp.csproj|c:\\unity(program)\\lab13(programming)\\bu-2025-sem2-gi244-week13-1670701166\\assets\\scripts\\anotherobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C314B753-291F-D8C0-3568-4A2BFD85049E}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\anotherobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C314B753-291F-D8C0-3568-4A2BFD85049E}|Assembly-CSharp.csproj|c:\\unity(program)\\lab13(programming)\\bu-2025-sem2-gi244-week13-1670701166\\assets\\scripts\\projectileobjectpool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C314B753-291F-D8C0-3568-4A2BFD85049E}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\projectileobjectpool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C314B753-291F-D8C0-3568-4A2BFD85049E}|Assembly-CSharp.csproj|C:\\Unity(program)\\Lab13(Programming)\\bu-2025-sem2-gi244-week13-1670701166\\assets\\scripts\\persistentobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C314B753-291F-D8C0-3568-4A2BFD85049E}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\persistentobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C314B753-291F-D8C0-3568-4A2BFD85049E}|Assembly-CSharp.csproj|c:\\unity(program)\\lab13(programming)\\bu-2025-sem2-gi244-week13-1670701166\\assets\\scripts\\anotherobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C314B753-291F-D8C0-3568-4A2BFD85049E}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\anotherobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C314B753-291F-D8C0-3568-4A2BFD85049E}|Assembly-CSharp.csproj|c:\\unity(program)\\lab13(programming)\\bu-2025-sem2-gi244-week13-1670701166\\assets\\scripts\\gamesettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C314B753-291F-D8C0-3568-4A2BFD85049E}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gamesettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C314B753-291F-D8C0-3568-4A2BFD85049E}|Assembly-CSharp.csproj|c:\\unity(program)\\lab13(programming)\\bu-2025-sem2-gi244-week13-1670701166\\assets\\scripts\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C314B753-291F-D8C0-3568-4A2BFD85049E}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C314B753-291F-D8C0-3568-4A2BFD85049E}|Assembly-CSharp.csproj|C:\\Unity(program)\\Lab13(Programming)\\bu-2025-sem2-gi244-week13-1670701166\\assets\\scripts\\healthv1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -27,19 +39,58 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "AnotherObject.cs",
-              "DocumentMoniker": "C:\\Unity(program)\\Lab13(Programming)\\bu-2025-sem2-gi244-week13-1670701166\\Assets\\Scripts\\AnotherObject.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\AnotherObject.cs",
-              "ToolTip": "C:\\Unity(program)\\Lab13(Programming)\\bu-2025-sem2-gi244-week13-1670701166\\Assets\\Scripts\\AnotherObject.cs",
-              "RelativeToolTip": "Assets\\Scripts\\AnotherObject.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAqAAAAAAAAAA==",
+              "Title": "ProjectileObjectPool.cs",
+              "DocumentMoniker": "C:\\Unity(program)\\Lab13(Programming)\\bu-2025-sem2-gi244-week13-1670701166\\Assets\\Scripts\\ProjectileObjectPool.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ProjectileObjectPool.cs",
+              "ToolTip": "C:\\Unity(program)\\Lab13(Programming)\\bu-2025-sem2-gi244-week13-1670701166\\Assets\\Scripts\\ProjectileObjectPool.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ProjectileObjectPool.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAowBoAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-17T08:02:16.386Z",
+              "WhenOpened": "2026-04-17T08:48:00.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PlayerController.cs",
+              "DocumentMoniker": "C:\\Unity(program)\\Lab13(Programming)\\bu-2025-sem2-gi244-week13-1670701166\\Assets\\Scripts\\PlayerController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerController.cs",
+              "ToolTip": "C:\\Unity(program)\\Lab13(Programming)\\bu-2025-sem2-gi244-week13-1670701166\\Assets\\Scripts\\PlayerController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerController.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T08:44:26.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GameSettings.cs",
+              "DocumentMoniker": "C:\\Unity(program)\\Lab13(Programming)\\bu-2025-sem2-gi244-week13-1670701166\\Assets\\Scripts\\GameSettings.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\GameSettings.cs",
+              "ToolTip": "C:\\Unity(program)\\Lab13(Programming)\\bu-2025-sem2-gi244-week13-1670701166\\Assets\\Scripts\\GameSettings.cs",
+              "RelativeToolTip": "Assets\\Scripts\\GameSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T08:16:34.587Z",
               "EditorCaption": ""
             },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AnotherObject.cs",
+              "DocumentMoniker": "C:\\Unity(program)\\Lab13(Programming)\\bu-2025-sem2-gi244-week13-1670701166\\Assets\\Scripts\\AnotherObject.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\AnotherObject.cs",
+              "ToolTip": "C:\\Unity(program)\\Lab13(Programming)\\bu-2025-sem2-gi244-week13-1670701166\\Assets\\Scripts\\AnotherObject.cs",
+              "RelativeToolTip": "Assets\\Scripts\\AnotherObject.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAowCIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T08:02:16.386Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -49,13 +100,14 @@
               "RelativeDocumentMoniker": "Assets\\Scripts\\PersistentObject.cs",
               "ToolTip": "C:\\Unity(program)\\Lab13(Programming)\\bu-2025-sem2-gi244-week13-1670701166\\Assets\\Scripts\\PersistentObject.cs",
               "RelativeToolTip": "Assets\\Scripts\\PersistentObject.cs",
-              "ViewState": "AgIAACMAAAAAAAAAAAAwwDgAAAAmAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-17T07:53:31.084Z"
+              "WhenOpened": "2026-04-17T07:53:31.084Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 5,
               "Title": "HealthV1.cs",
               "DocumentMoniker": "C:\\Unity(program)\\Lab13(Programming)\\bu-2025-sem2-gi244-week13-1670701166\\Assets\\Scripts\\HealthV1.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\HealthV1.cs",
