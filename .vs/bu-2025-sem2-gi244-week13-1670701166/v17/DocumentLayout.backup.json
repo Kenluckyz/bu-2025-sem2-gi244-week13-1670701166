@@ -1,0 +1,73 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Unity(program)\\Lab13(Programming)\\bu-2025-sem2-gi244-week13-1670701166\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C314B753-291F-D8C0-3568-4A2BFD85049E}|Assembly-CSharp.csproj|c:\\unity(program)\\lab13(programming)\\bu-2025-sem2-gi244-week13-1670701166\\assets\\scripts\\anotherobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C314B753-291F-D8C0-3568-4A2BFD85049E}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\anotherobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C314B753-291F-D8C0-3568-4A2BFD85049E}|Assembly-CSharp.csproj|C:\\Unity(program)\\Lab13(Programming)\\bu-2025-sem2-gi244-week13-1670701166\\assets\\scripts\\persistentobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C314B753-291F-D8C0-3568-4A2BFD85049E}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\persistentobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C314B753-291F-D8C0-3568-4A2BFD85049E}|Assembly-CSharp.csproj|C:\\Unity(program)\\Lab13(Programming)\\bu-2025-sem2-gi244-week13-1670701166\\assets\\scripts\\healthv1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C314B753-291F-D8C0-3568-4A2BFD85049E}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\healthv1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AnotherObject.cs",
+              "DocumentMoniker": "C:\\Unity(program)\\Lab13(Programming)\\bu-2025-sem2-gi244-week13-1670701166\\Assets\\Scripts\\AnotherObject.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\AnotherObject.cs",
+              "ToolTip": "C:\\Unity(program)\\Lab13(Programming)\\bu-2025-sem2-gi244-week13-1670701166\\Assets\\Scripts\\AnotherObject.cs",
+              "RelativeToolTip": "Assets\\Scripts\\AnotherObject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T08:02:16.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PersistentObject.cs",
+              "DocumentMoniker": "C:\\Unity(program)\\Lab13(Programming)\\bu-2025-sem2-gi244-week13-1670701166\\Assets\\Scripts\\PersistentObject.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PersistentObject.cs",
+              "ToolTip": "C:\\Unity(program)\\Lab13(Programming)\\bu-2025-sem2-gi244-week13-1670701166\\Assets\\Scripts\\PersistentObject.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PersistentObject.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAwwDgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T07:53:31.084Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HealthV1.cs",
+              "DocumentMoniker": "C:\\Unity(program)\\Lab13(Programming)\\bu-2025-sem2-gi244-week13-1670701166\\Assets\\Scripts\\HealthV1.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\HealthV1.cs",
+              "ToolTip": "C:\\Unity(program)\\Lab13(Programming)\\bu-2025-sem2-gi244-week13-1670701166\\Assets\\Scripts\\HealthV1.cs",
+              "RelativeToolTip": "Assets\\Scripts\\HealthV1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T07:42:01.974Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
